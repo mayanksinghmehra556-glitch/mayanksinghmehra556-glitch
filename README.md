@@ -12,7 +12,7 @@
 ## About Me
 
 <div align="center">
-  <img align="right" width="190" src="https://commons.wikimedia.org/wiki/Special:FilePath/Cyberpunk_Edgerunners_logo.png" alt="Cyberpunk: Edgerunners" />
+  <!-- Neon-green Edgerunners emblem will sit here once its image asset is uploaded to the repository. -->
 </div>
 
 Hey! I'm a student exploring software development and working towards becoming a full-stack developer.
@@ -51,14 +51,17 @@ Currently exploring **C++, DSA, JavaScript and backend development**. Still lear
 ## GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mayanksinghmehra556-glitch&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7FF&icon_color=39FF14&text_color=FFFFFF" alt="Mayank's GitHub stats" />
-  <img height="165" src="https://streak-stats.demolab.com?user=mayanksinghmehra556-glitch&theme=tokyonight&hide_border=true&background=0D1117&ring=00F7FF&fire=39FF14&currStreakLabel=00F7FF" alt="GitHub streak" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mayanksinghmehra556-glitch&theme=github_dark" width="100%" alt="GitHub profile summary" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=mayanksinghmehra556-glitch&theme=github-dark-blue&hide_border=true" height="165" alt="GitHub contribution streak" />
 </p>
 
 ## Contribution Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mayanksinghmehra556-glitch&bg_color=0D1117&color=FFFFFF&line=00F7FF&point=39FF14&area=true&hide_border=true" width="100%" alt="Contribution graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mayanksinghmehra556-glitch&theme=github-compact&hide_border=true" width="100%" alt="Contribution graph" />
 </p>
 
 ---
