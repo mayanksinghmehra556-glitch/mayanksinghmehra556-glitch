@@ -57,19 +57,13 @@ Currently exploring **C++, DSA, JavaScript and backend development**. Still lear
 
 ## GitHub Stats
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mayanksinghmehra556-glitch&theme=github_dark" width="100%" alt="GitHub profile summary" />
-</p>
+
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=mayanksinghmehra556-glitch&theme=github-dark-blue&hide_border=true" height="165" alt="GitHub contribution streak" />
 </p>
 
-## Contribution Graph
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mayanksinghmehra556-glitch&theme=github-compact&hide_border=true" width="100%" alt="Contribution graph" />
-</p>
 
 ---
 
