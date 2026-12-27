@@ -11,9 +11,9 @@
 
 ## About Me
 
-<div align="center">
-  <!-- Neon-green Edgerunners emblem will sit here once its image asset is uploaded to the repository. -->
-</div>
+<table>
+<tr>
+<td width="65%" valign="middle">
 
 Hey! I'm a student exploring software development and working towards becoming a full-stack developer.
 
@@ -21,7 +21,14 @@ I enjoy experimenting with technologies, solving problems, joining hackathons, a
 
 Currently exploring **C++, DSA, JavaScript and backend development**. Still learning, still debugging, and occasionally wondering why the code worked five minutes ago.
 
-<br clear="right"/>
+**Always down to build something crazy.**
+
+</td>
+<td width="35%" align="center" valign="middle">
+  <img src="./edgerunners-emblem.jpg" width="220" alt="Neon-green Edgerunners emblem" />
+</td>
+</tr>
+</table>
 
 ---
 
