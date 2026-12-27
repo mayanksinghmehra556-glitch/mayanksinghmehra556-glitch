@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Cyberpunk_Edgerunners_logo.png" width="420" alt="Cyberpunk: Edgerunners logo" />
-
-# Hey, I'm Mayank 👋
+# MAYANK SINGH MEHRA
 
 ### Full-Stack Developer in the Making
 **Always down to build something crazy.**
